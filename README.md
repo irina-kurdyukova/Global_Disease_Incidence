@@ -73,9 +73,13 @@
 
 [Jupyter Notebook с анализом данных](notebooks/Global_Disease_Incidence_Analysis.ipynb)
 
+[Итоговый аналитический набор данных (CSV)](data/processed/disease_analysis_8_diseases_lung_cvd_demo_full.csv)
+
 ## Воспроизведение исследования
 
-Для работы с проектом необходимы Python, Jupyter Notebook и библиотеки `pandas`, `numpy`, `matplotlib`, `seaborn`, `pycountry`, `requests`, `openpyxl`, `xlrd` и `pyarrow`.
+Для работы с проектом необходимы Python, Jupyter Notebook и библиотеки `pandas`, `numpy`, `matplotlib`, `seaborn`, `pycountry`, `requests`, `openpyxl`, `xlrd`, `pyarrow`, `plotly` и `kaleido`.
+
+Для построения интерактивной географической карты используется библиотека `plotly`, для сохранения карты в формате PNG — `kaleido`. Для экспорта изображения также необходим установленный Chrome или Chromium.
 
 Основной файл анализа: `notebooks/Global_Disease_Incidence_Analysis.ipynb`.
 
